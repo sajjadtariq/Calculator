@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap');
+@import "tailwindcss";
+
+*,
+span {
+    font-family: "BBH Sans Bogle", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
